@@ -12,9 +12,6 @@ Este código es un servidor Node.js que utiliza el framework Express.js para cre
 
 ## Funciones
 
-### wait
-
-La función `wait()` recibe un parámetro en milisegundos y devuelve una promesa que se resuelve después de que haya pasado el tiempo especificado.
 
 ### set_record
 
